@@ -3,8 +3,7 @@
 **Student ID:** IT24061  
 **Course Title:** Software Engineering and Project Management  
 **Course Code:** ICT3106
-
-**Academic Level:** B.Sc. Engineering, 3rd Year  
+  
 **Language used for examples:** Java 17+  
 **Code note:** The five main pattern examples are complete, standalone Java programs. Save each using the public class name shown in its code block (for example, `SingletonExample.java`) and run it with Java 17 or later. Short snippets in the problem descriptions are illustrative fragments.  
 **References:** See [Section 9](#9-references).
